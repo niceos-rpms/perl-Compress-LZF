@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Compress-LZF"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Compress-LZF",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Compress-LZF"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dd2d638c099234fce13b91a2452f22f1d6090ba816a64cfc931b4aa00b08f36e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b7ac465fa77f62beaa0d9e49298c0be44325c4687159e05d3c216f35dad27b74"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Compress-LZF@3.8-1",
+      "type": "library",
+      "version": "3.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ec41afbda07ce7a83610f4794c5a8de49caa9d0ca9f6713826fa971a2d2b64ed"
+        }
+      ],
+      "name": "Compress-LZF-3.8.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "Compress-LZF-3.8.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Compress-LZF-3.8.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f36752e942e8c93c417a46f29ac414ce3f23e1d92bec7934863c580aea3b54f"
+        }
+      ],
+      "name": "Compress-LZF-3.8-Unbundle-liblzf.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Compress-LZF/raw/rawhide/f/Compress-LZF-3.8-Unbundle-liblzf.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Compress-LZF-3.8-Unbundle-liblzf.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Compress-LZF"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Compress-LZF",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Compress-LZF"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dd2d638c099234fce13b91a2452f22f1d6090ba816a64cfc931b4aa00b08f36e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b7ac465fa77f62beaa0d9e49298c0be44325c4687159e05d3c216f35dad27b74"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Compress-LZF@3.8-1",
+      "type": "library",
+      "version": "3.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

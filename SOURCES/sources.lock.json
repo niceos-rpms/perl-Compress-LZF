@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "Compress-LZF-3.8.tar.gz",
+      "gost12": "db60e1dec37e2d03498518f08133fe005b30bd015453601312bc00e78cfa9f8a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Compress-LZF-3.8.tar.gz",
+      "remote_url": null,
+      "sha256": "ec41afbda07ce7a83610f4794c5a8de49caa9d0ca9f6713826fa971a2d2b64ed",
+      "size": 31808,
+      "token": "Compress-LZF-3.8.tar.gz",
+      "wanted": "Compress-LZF-3.8.tar.gz"
+    },
+    {
+      "dst_name": "Compress-LZF-3.8-Unbundle-liblzf.patch",
+      "gost12": "3e90dee6709ad941ab67592aa1955aaa6490538179667887bacb6108a10b2c47",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "Compress-LZF-3.8-Unbundle-liblzf.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Compress-LZF/raw/rawhide/f/Compress-LZF-3.8-Unbundle-liblzf.patch",
+      "sha256": "6f36752e942e8c93c417a46f29ac414ce3f23e1d92bec7934863c580aea3b54f",
+      "size": 39675,
+      "token": "https://src.fedoraproject.org/rpms/perl-Compress-LZF/raw/rawhide/f/Compress-LZF-3.8-Unbundle-liblzf.patch",
+      "wanted": "Compress-LZF-3.8-Unbundle-liblzf.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Compress-LZF",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.8-1",
+    "name": "perl-Compress-LZF",
+    "release": "1",
+    "version": "3.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Compress-LZF.spec",
+    "gost12": "ce9c9c3dbafd59414227cecb9bf8219165f9b87335451bb74007271747669c20",
+    "preprocessed_sha256": "63304f6b24aa0889fcf91a41712143c07288b87a770e4b9f672a40fe8b1e0369",
+    "sha256": "dd2d638c099234fce13b91a2452f22f1d6090ba816a64cfc931b4aa00b08f36e"
+  }
+}
